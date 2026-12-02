@@ -1,17 +1,16 @@
 {
   "name": "Khách hàng A1",
-  "short_name": "Khách hàng A1",
-  "description": "Quản lý chi tiêu cá nhân, lưu trên Google Sheet của bạn",
-  "lang": "vi",
-  "start_url": "./index.html",
+  "short_name": "Khách A1",
+  "description": "Quản lý thời gian cá nhân: coi thời gian như tiền.",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#2db84b",
-  "theme_color": "#2db84b",
+  "background_color": "#F5F6F8",
+  "theme_color": "#4F46E5",
+  "lang": "vi",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
   ]
 }
